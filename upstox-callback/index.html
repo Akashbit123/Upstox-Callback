@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connecting Upstox | AstraFi</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel callback-panel">
+      <div class="brand-row">
+        <div class="brand-mark">AF</div>
+        <div>
+          <p class="eyebrow">AstraFi</p>
+          <h1 id="title">Connecting your Upstox account</h1>
+        </div>
+      </div>
+
+      <div class="status-card" id="statusCard">
+        <div class="spinner" id="spinner" aria-hidden="true"></div>
+        <div>
+          <p class="status-title" id="statusTitle">Finishing secure authentication</p>
+          <p class="status-copy" id="statusCopy">You will be returned to AstraFi automatically.</p>
+        </div>
+      </div>
+
+      <button class="primary-button" id="openAppButton" type="button" hidden>
+        Return to AstraFi
+      </button>
+
+      <p class="hint" id="hint">
+        Keep this page open for a moment. If the app does not open, use the button above.
+      </p>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>
